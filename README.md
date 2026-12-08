@@ -21,6 +21,10 @@ Daily tracking of PC hardware prices in China, by [@Neonfpin](https://github.com
 | DDR5 32G | from ¥1,399 | third-tier domestic kits, data to 2026-12-04 |
 | DDR4 32G | ~¥737 | low end easing |
 
+## Price trend
+
+![Price trend](assets/price-trend.png)
+
 ## Data
 
 Daily records live in [`data/prices.csv`](data/prices.csv), starting 2026-12-04.
