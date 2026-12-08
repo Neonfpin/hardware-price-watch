@@ -1,0 +1,41 @@
+date,item,price_cny,caliber,note
+2026-12-04,RTX 5060 8G,3430,channel_low,diannaobaojia 2026-12-03 update; range 3430-3600
+2026-12-04,RTX 5060 Ti 16G,5680,channel_low,range 5680-6049
+2026-12-04,RTX 4060 8G,2740,channel,range incl retail 2499-2740
+2026-12-04,RTX 4060 8G (Xianyu),2415,secondhand_median_asking,h3xsearch 2026-12-03; 20 listings
+2026-12-04,SSD 1TB Zhitai TiPlus7100,799,reference,hcit 2026-11-25
+2026-12-04,SSD 2TB Zhitai TiPlus7100,1449,reference,hcit 2026-11-25
+2026-12-04,DDR5 32G,1459,reference_low,third-tier domestic; data to 2026-11-27
+2026-12-05,RTX 5060 8G,3430,channel_low,flat
+2026-12-05,RTX 5060 Ti 16G,5680,channel_low,flat
+2026-12-05,RTX 4060 8G,2740,channel,flat
+2026-12-05,RTX 4060 8G (Xianyu),2415,secondhand_median_asking,flat
+2026-12-05,SSD 1TB WD SN770,749,reference,hcit 2026-12-01 guide
+2026-12-05,SSD 2TB Zhitai TiPlus7100,1449,reference,flat
+2026-12-05,DDR5 32G,1459,reference_low,flat
+2026-12-06,RTX 5060 8G,3350,channel_low,down 80
+2026-12-06,RTX 5060 Ti 16G,5680,channel_low,flat
+2026-12-06,RTX 4060 8G,2740,channel,flat; refurbished-channel 2409
+2026-12-06,RTX 4060 8G (Xianyu),2390,secondhand_median_asking,down 25; 40 listings
+2026-12-06,RTX 5060 (Xianyu),3126,secondhand_median_asking,40 listings
+2026-12-06,SSD 1TB PCIe4.0 avg,734,market_average,Hupu 2026-12-05
+2026-12-06,SSD 2TB PCIe4.0 avg,1385,market_average,Hupu 2026-12-05
+2026-12-06,DDR5 32G,1399,reference_low,down 161; data to 2026-12-04
+2026-12-07,RTX 5060 8G,3350,channel_low,flat
+2026-12-07,RTX 5060 Ti 16G,5680,channel_low,flat
+2026-12-07,RTX 4060 8G,2740,channel,flat
+2026-12-07,RTX 4060 8G (Xianyu),2390,secondhand_median_asking,flat
+2026-12-07,RTX 5060 (Xianyu),3126,secondhand_median_asking,flat
+2026-12-07,SSD 1TB PCIe4.0 avg,734,market_average,flat
+2026-12-07,SSD 2TB PCIe4.0 avg,1385,market_average,flat
+2026-12-07,DDR5 32G,1399,reference_low,flat; data to 2026-12-04
+2026-12-07,DDR4 32G,737,reference_low,low end easing
+2026-12-08,RTX 5060 8G,3350,channel_low,flat
+2026-12-08,RTX 5060 Ti 16G,5680,channel_low,flat; Colorful models down 100-200
+2026-12-08,RTX 4060 8G,2740,channel,flat; refurbished-channel 2409
+2026-12-08,RTX 4060 8G (Xianyu),2390,secondhand_median_asking,flat
+2026-12-08,RTX 5060 (Xianyu),3126,secondhand_median_asking,flat
+2026-12-08,SSD 1TB PCIe4.0 avg,679,market_average,Hupu 2026-12-07; down 55
+2026-12-08,SSD 2TB PCIe4.0 avg,1385,market_average,flat
+2026-12-08,DDR5 32G,1399,reference_low,flat; data to 2026-12-04
+2026-12-08,DDR4 32G,737,reference_low,flat
