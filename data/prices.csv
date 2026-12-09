@@ -39,3 +39,12 @@ date,item,price_cny,caliber,note
 2026-12-08,SSD 2TB PCIe4.0 avg,1385,market_average,flat
 2026-12-08,DDR5 32G,1399,reference_low,flat; data to 2026-12-04
 2026-12-08,DDR4 32G,737,reference_low,flat
+2026-12-09,RTX 5060 8G,3350,channel_low,flat; diannaobaojia 2026-12-08 update
+2026-12-09,RTX 5060 Ti 16G,5680,channel_low,flat; range 5680-6049
+2026-12-09,RTX 4060 8G,2740,channel,flat; refurbished-channel 2409
+2026-12-09,RTX 4060 8G (Xianyu),2390,secondhand_median_asking,flat; h3xsearch 2026-12-08
+2026-12-09,RTX 5060 (Xianyu),3126,secondhand_median_asking,flat; h3xsearch 2026-12-08
+2026-12-09,SSD 1TB PCIe4.0 avg,669,market_average,Hupu 2026-12-08; down 10
+2026-12-09,SSD 2TB PCIe4.0 avg,1385,market_average,flat; Hupu 2026-12-08
+2026-12-09,DDR5 32G,1399,reference_low,flat; data to 2026-12-04; mainstream avg 1958
+2026-12-09,DDR4 32G,737,reference_low,flat
