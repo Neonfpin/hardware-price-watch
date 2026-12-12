@@ -9,17 +9,17 @@ Daily tracking of PC hardware prices in China, by [@Neonfpin](https://github.com
 - **Memory:** DDR4 32G, DDR5 32G (2×16)
 - **Platforms watched:** Pinduoduo, Douyin, Taobao, Xianyu (second-hand)
 
-## Latest snapshot (2026-12-11)
+## Latest snapshot (2026-12-12)
 
 | Item | Price (CNY) | Note |
 |---|---|---|
-| RTX 5060 8G | from ¥3,350 | channel reference, flat |
-| RTX 5060 Ti 16G | ¥5,680–6,049 | channel reference, flat |
-| RTX 4060 8G | ¥2,740 channel / ¥2,390 Xianyu median asking | second-hand asking ≠ sold price |
-| SSD 1TB | ~¥605 avg (PCIe 4.0) | flat (Hupu 2026-12-10) |
-| SSD 2TB | ~¥1,385 avg (PCIe 4.0) | flat; Zhitai TiPlus7100 ¥1,449 reference |
-| DDR5 32G | from ¥1,399 | third-tier domestic kits, data to 2026-12-04; 16GB×2 ¥1,850 (Hupu 2026-12-10) |
-| DDR4 32G | ~¥737 | carried flat; no new figure 2026-12-10 |
+| RTX 5060 8G | from ¥3,330 | channel reference, down ¥20 (diannaobaojia 2026-12-11); Hupu lowest ¥3,199 flat |
+| RTX 5060 Ti 16G | ¥5,680–6,149 | channel reference, low flat, upper up ¥100 |
+| RTX 4060 8G | ¥2,740 channel / ¥2,390 Xianyu median asking | flat; second-hand asking ≠ sold price |
+| SSD 1TB | ~¥605 avg (PCIe 4.0) | flat (Hupu 2026-12-11) |
+| SSD 2TB | ~¥1,359 avg (PCIe 4.0) | Hupu 2026-12-11 poster; down ¥26 vs carried ¥1,385 |
+| DDR5 32G | from ¥1,399 | third-tier domestic kits, data to 2026-12-04; 16GB×2 ¥1,850 (Hupu 2026-12-11) |
+| DDR4 32G | ~¥737 | carried flat; no new figure 2026-12-11 |
 
 ## Price trend
 
