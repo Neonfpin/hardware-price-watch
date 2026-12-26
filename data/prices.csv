@@ -192,3 +192,12 @@ date,item,price_cny,caliber,note
 2026-12-25,SSD 2TB PCIe4.0 avg,1359,market_average,carried flat; no new Hupu text figure found 2026-12-24
 2026-12-25,DDR5 32G,1399,reference_low,flat; data to 2026-12-04; Hupu 16GBx2 1849 last figure
 2026-12-25,DDR4 32G,718,reference_low,carried flat; no new Hupu text figure found 2026-12-24
+2026-12-26,RTX 5060 8G,3330,channel_low,flat; diannaobaojia 2026-12-25 update; range 3330-3730
+2026-12-26,RTX 5060 Ti 16G,5700,channel_low,flat; diannaobaojia 2026-12-25; range 5700-6049 excl one 7950 outlier
+2026-12-26,RTX 4060 8G,2740,channel,carried flat; refurbished-channel 2439 flat diannaobaojia 2026-12-25; no new-channel entry
+2026-12-26,RTX 4060 8G (Xianyu),2390,secondhand_median_asking,carried flat; h3xsearch updated 2026-12-25 has no 4060 median
+2026-12-26,RTX 5060 (Xianyu),3100,secondhand_median_asking,flat; h3xsearch updated 2026-12-25; Dec cumulative; n=117
+2026-12-26,SSD 1TB PCIe4.0 avg,625,market_average,up 20 vs carried 605; Hupu 2026-12-25 post
+2026-12-26,SSD 2TB PCIe4.0 avg,1359,market_average,flat; Hupu 2026-12-25 post
+2026-12-26,DDR5 32G,1399,reference_low,flat; data to 2026-12-04; Hupu 2026-12-25 16GBx2 1900 up 51 vs last 1849
+2026-12-26,DDR4 32G,718,reference_low,carried flat; Hupu 2026-12-25 index only 21.44 CNY/GB no 16GBx2 figure
