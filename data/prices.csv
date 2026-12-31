@@ -237,3 +237,12 @@ date,item,price_cny,caliber,note
 2026-12-30,SSD 2TB PCIe4.0 avg,1359,market_average,carried flat; last Hupu 2026-12-25
 2026-12-30,DDR5 32G,1399,reference_low,flat; data to 2026-12-04; Hupu 2026-12-25 16GBx2 1900 last figure
 2026-12-30,DDR4 32G,718,reference_low,carried flat; no new Hupu text figure 2026-12-29
+2026-12-31,RTX 5060 8G,3330,channel_low,flat; diannaobaojia 2026-12-30 update; range 3330-3730
+2026-12-31,RTX 5060 Ti 16G,5700,channel_low,flat low; diannaobaojia 2026-12-30; range 5700-5950 upper down vs 6049
+2026-12-31,RTX 4060 8G,2740,channel,carried flat; refurbished-channel 2459 new MSI entry diannaobaojia 2026-12-30; no new-channel entry
+2026-12-31,RTX 4060 8G (Xianyu),2390,secondhand_median_asking,carried flat; h3xsearch updated 2026-12-30 has no 4060 median
+2026-12-31,RTX 5060 (Xianyu),3135,secondhand_median_asking,flat; h3xsearch updated 2026-12-30; Dec cumulative; n=136
+2026-12-31,SSD 1TB PCIe4.0 avg,625,market_average,carried flat; no Hupu 2026-12-30 figure found; last Hupu 2026-12-25
+2026-12-31,SSD 2TB PCIe4.0 avg,1359,market_average,carried flat; last Hupu 2026-12-25
+2026-12-31,DDR5 32G,1399,reference_low,flat; data to 2026-12-04; Hupu 2026-12-25 16GBx2 1900 last figure
+2026-12-31,DDR4 32G,718,reference_low,carried flat; no new Hupu text figure 2026-12-30
